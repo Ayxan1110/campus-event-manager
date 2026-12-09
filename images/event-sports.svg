@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-labelledby="t"><title id="t">Trophy and running track representing the inter-faculty sports cup</title>
+<rect width="500" height="300" fill="#23877b"/>
+<path d="M0 230 Q250 170 500 230 V300 H0z" fill="#e2583e"/>
+<path d="M0 255 Q250 195 500 255" fill="none" stroke="#f6f4ef" stroke-width="3" stroke-dasharray="14 10"/>
+<g fill="#f2b134"><path d="M205 60h90v40a45 45 0 0 1-90 0z"/><rect x="241" y="140" width="18" height="30"/><rect x="215" y="168" width="70" height="16" rx="4"/></g>
+<path d="M205 70h-22a22 22 0 0 0 22 40M295 70h22a22 22 0 0 1-22 40" fill="none" stroke="#f2b134" stroke-width="8"/>
+<polygon points="250,72 256,86 271,87 259,96 263,110 250,102 237,110 241,96 229,87 244,86" fill="#fff"/>
+</svg>

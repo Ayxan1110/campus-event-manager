@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Event Manager – explore university events, register for activities and view event statistics.">
+  <meta name="author" content="Aykhan Dadashov">
+  <title>Campus Event Manager | Home</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header & navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Event Manager
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰ Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="tasks.html">Tasks</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">Riga Nordic University · Spring 2027</span>
+          <h1 id="hero-title">Discover, register and enjoy campus life.</h1>
+          <p>Campus Event Manager brings every university event into one place. Explore upcoming activities, register in seconds, manage participant information and follow event statistics.</p>
+          <div class="hero-actions">
+            <a class="btn" href="tasks.html#task-24">Register for an event</a>
+            <a class="btn btn-light" href="tasks.html">Open the 30 tasks</a>
+          </div>
+          <p class="hero-byline">Created by <strong>Aykhan Dadashov</strong> · <time datetime="2026-12-09">9 December 2026</time></p>
+        </div>
+        <img class="hero-image" src="images/hero-campus.svg" alt="Illustration of a university building decorated with event flags" width="480" height="360">
+      </div>
+    </section>
+
+    <!-- ===== Dashboard statistics ===== -->
+    <section class="section" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Dashboard</span>
+            <h2 id="stats-title">Event statistics at a glance</h2>
+          </div>
+          <p>Semester overview, updated weekly by the Student Union.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card stat-card">
+            <span class="stat-value">24</span>
+            <span class="stat-label">Upcoming events this semester</span>
+          </article>
+          <article class="card stat-card">
+            <span class="stat-value">1,248</span>
+            <span class="stat-label">Student registrations</span>
+          </article>
+          <article class="card stat-card">
+            <span class="stat-value">€12</span>
+            <span class="stat-label">Average registration fee</span>
+          </article>
+          <article class="card stat-card">
+            <span class="stat-value">86%</span>
+            <span class="stat-label">Average seat occupancy</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured events (cards) ===== -->
+    <section class="section" aria-labelledby="events-title" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Featured</span>
+            <h2 id="events-title">Upcoming events</h2>
+          </div>
+          <a class="btn btn-secondary" href="tasks.html#task-7">See the event array tasks</a>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card event-card">
+            <figure>
+              <img src="images/event-tech.svg" alt="Laptop showing code on screen" width="500" height="300" loading="lazy">
+              <time class="date-badge" datetime="2027-03-15"><span>Mar</span>15</time>
+            </figure>
+            <div class="card-body">
+              <span class="tag">Technology</span>
+              <h3>Tech Innovation Summit</h3>
+              <ul class="event-meta">
+                <li>📍 Main Auditorium, Building A</li>
+                <li>🕘 09:30 – 16:00</li>
+                <li>💶 €15 registration</li>
+              </ul>
+              <div class="seats" data-tooltip="96 of 120 seats taken">
+                96 / 120 seats
+                <div class="progress"><span style="width: 80%"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <figure>
+              <img src="images/event-music.svg" alt="Music notes under a stage spotlight" width="500" height="300" loading="lazy">
+              <time class="date-badge" datetime="2027-04-02"><span>Apr</span>02</time>
+            </figure>
+            <div class="card-body">
+              <span class="tag tag-coral">Cultural</span>
+              <h3>Spring Music Festival</h3>
+              <ul class="event-meta">
+                <li>📍 Campus Green</li>
+                <li>🕘 18:00 – 23:00</li>
+                <li>💶 €10 registration</li>
+              </ul>
+              <div class="seats" data-tooltip="310 of 400 tickets taken">
+                310 / 400 seats
+                <div class="progress"><span style="width: 78%"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <figure>
+              <img src="images/event-career.svg" alt="Briefcase next to a chat bubble" width="500" height="300" loading="lazy">
+              <time class="date-badge" datetime="2027-04-20"><span>Apr</span>20</time>
+            </figure>
+            <div class="card-body">
+              <span class="tag tag-gold">Career</span>
+              <h3>Career Networking Day</h3>
+              <ul class="event-meta">
+                <li>📍 Conference Hall B</li>
+                <li>🕘 10:00 – 15:00</li>
+                <li>💶 Free entry</li>
+              </ul>
+              <div class="seats" data-tooltip="Only 8 seats left!">
+                142 / 150 seats
+                <div class="progress"><span style="width: 95%"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <figure>
+              <img src="images/event-sports.svg" alt="Golden trophy above a running track" width="500" height="300" loading="lazy">
+              <time class="date-badge" datetime="2027-05-08"><span>May</span>08</time>
+            </figure>
+            <div class="card-body">
+              <span class="tag tag-navy">Sports</span>
+              <h3>Inter-Faculty Sports Cup</h3>
+              <ul class="event-meta">
+                <li>📍 University Stadium</li>
+                <li>🕘 11:00 – 18:00</li>
+                <li>💶 €5 registration</li>
+              </ul>
+              <div class="seats" data-tooltip="Plenty of seats available">
+                120 / 300 seats
+                <div class="progress"><span style="width: 40%"></span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Categories & schedule ===== -->
+    <section class="section" aria-labelledby="categories-title" style="padding-top: 0;">
+      <div class="container grid grid-2">
+        <div>
+          <span class="eyebrow">Browse</span>
+          <h2 id="categories-title">Event categories</h2>
+          <ul class="category-list">
+            <li>Academic <span class="count-pill">6</span></li>
+            <li>Cultural <span class="count-pill">5</span></li>
+            <li>Sports <span class="count-pill">4</span></li>
+            <li>Career <span class="count-pill">4</span></li>
+            <li>Technology <span class="count-pill">3</span></li>
+            <li>Volunteering <span class="count-pill">2</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="eyebrow">This week</span>
+          <h2>Schedule</h2>
+          <div class="table-wrap">
+            <table>
+              <caption>Events between 15 and 19 March 2027</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Day</th>
+                  <th scope="col">Event</th>
+                  <th scope="col">Venue</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Mon</td><td>Tech Innovation Summit</td><td>Auditorium A</td></tr>
+                <tr><td>Tue</td><td>Research Poster Session</td><td>Library Hall</td></tr>
+                <tr><td>Wed</td><td>Volunteer Fair</td><td>Student Centre</td></tr>
+                <tr><td>Thu</td><td>Debate Club Finals</td><td>Room 204</td></tr>
+                <tr><td>Fri</td><td>International Food Evening</td><td>Cafeteria</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Mini project teaser ===== -->
+    <section class="section" aria-labelledby="teaser-title" style="padding-top: 0;">
+      <div class="container">
+        <div class="mp-teaser">
+          <div>
+            <span class="eyebrow">My mini project</span>
+            <h2 id="teaser-title">Creator Hub</h2>
+            <p>A dashboard page that finds Instagram creators and shows which brands they work with. You type a request in plain words, and AI turns it into filters you can see and change.</p>
+            <a class="btn" href="mini-project.html">See the project &amp; screenshots →</a>
+          </div>
+          <a href="mini-project.html" aria-label="Open the Creator Hub mini project page">
+            <img src="images/mini-project/slide-01-cover.png" alt="Cover slide of the Creator Hub presentation" width="1920" height="1080" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action ===== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>30 interactive JavaScript tasks</h2>
+            <p>Strings, arrays, functions, validation, forms, objects, timers and events — all in one place.</p>
+          </div>
+          <a class="btn btn-light" href="tasks.html">Go to task navigation →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Campus Event Manager</h2>
+          <p>A university event management website built with HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div>
+          <h2>Student</h2>
+          <p>Aykhan Dadashov</p>
+          <p>Assigned set: A</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="mini-project.html">Mini Project</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year">2026</span> Aykhan Dadashov · Web Technologies Practical Examination 2026/2027 · Riga Nordic University</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

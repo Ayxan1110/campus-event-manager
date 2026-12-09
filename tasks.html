@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The 30 interactive JavaScript tasks of Set A – Campus Event Manager.">
+  <meta name="author" content="Aykhan Dadashov">
+  <title>Campus Event Manager | Tasks</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Event Manager
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰ Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="tasks.html" aria-current="page">Tasks</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Set A · 30 tasks</span>
+        <h1>Task navigation</h1>
+        <p>Click any task to jump to it. Every task has a description, an input area, a button to run it and a result area.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <!-- =====================================================
+           TASK NAVIGATION (30 clickable links)
+           ===================================================== -->
+      <nav class="section" id="task-nav" aria-label="Task navigation">
+        <div class="task-nav-group">
+          <h3>String manipulation</h3>
+          <ul class="task-nav-list">
+            <li><a class="task-link" href="#task-1"><b>1</b>Reverse title</a></li>
+            <li><a class="task-link" href="#task-2"><b>2</b>First, middle, last</a></li>
+            <li><a class="task-link" href="#task-3"><b>3</b>Longest word</a></li>
+            <li><a class="task-link" href="#task-4"><b>4</b>Upper / lower case</a></li>
+            <li><a class="task-link" href="#task-5"><b>5</b>Keyword search</a></li>
+            <li><a class="task-link" href="#task-6"><b>6</b>Text analysis</a></li>
+          </ul>
+        </div>
+        <div class="task-nav-group">
+          <h3>Arrays and array methods</h3>
+          <ul class="task-nav-list">
+            <li><a class="task-link" href="#task-7"><b>7</b>Event list</a></li>
+            <li><a class="task-link" href="#task-8"><b>8</b>Second-last event</a></li>
+            <li><a class="task-link" href="#task-9"><b>9</b>Popup events</a></li>
+            <li><a class="task-link" href="#task-10"><b>10</b>Find position</a></li>
+            <li><a class="task-link" href="#task-11"><b>11</b>map() +€5 fee</a></li>
+            <li><a class="task-link" href="#task-12"><b>12</b>Sort fees</a></li>
+            <li><a class="task-link" href="#task-13"><b>13</b>splice() remove</a></li>
+            <li><a class="task-link" href="#task-14"><b>14</b>splice() insert</a></li>
+          </ul>
+        </div>
+        <div class="task-nav-group">
+          <h3>Functions and calculations</h3>
+          <ul class="task-nav-list">
+            <li><a class="task-link" href="#task-15"><b>15</b>Fee calculator</a></li>
+            <li><a class="task-link" href="#task-16"><b>16</b>Total cost</a></li>
+            <li><a class="task-link" href="#task-17"><b>17</b>15% discount</a></li>
+            <li><a class="task-link" href="#task-18"><b>18</b>Capacity check</a></li>
+            <li><a class="task-link" href="#task-19"><b>19</b>Average fee</a></li>
+          </ul>
+        </div>
+        <div class="task-nav-group">
+          <h3>Input and validation</h3>
+          <ul class="task-nav-list">
+            <li><a class="task-link" href="#task-20"><b>20</b>Mobile number</a></li>
+            <li><a class="task-link" href="#task-21"><b>21</b>Numbers or strings</a></li>
+            <li><a class="task-link" href="#task-22"><b>22</b>Participant ID</a></li>
+            <li><a class="task-link" href="#task-23"><b>23</b>Email check</a></li>
+          </ul>
+        </div>
+        <div class="task-nav-group">
+          <h3>Forms and data handling</h3>
+          <ul class="task-nav-list">
+            <li><a class="task-link" href="#task-24"><b>24</b>Registration form</a></li>
+            <li><a class="task-link" href="#task-25"><b>25</b>Participant table</a></li>
+            <li><a class="task-link" href="#task-26"><b>26</b>Participant count</a></li>
+          </ul>
+        </div>
+        <div class="task-nav-group">
+          <h3>Objects, time and events</h3>
+          <ul class="task-nav-list">
+            <li><a class="task-link" href="#task-27"><b>27</b>Event object</a></li>
+            <li><a class="task-link" href="#task-28"><b>28</b>Event info card</a></li>
+            <li><a class="task-link" href="#task-29"><b>29</b>Countdown timer</a></li>
+            <li><a class="task-link" href="#task-30"><b>30</b>Double-click card</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- =====================================================
+           STRING MANIPULATION (Tasks 1–6)
+           ===================================================== -->
+      <h2 class="task-group-title">String manipulation</h2>
+
+      <article class="task" id="task-1">
+        <header class="task-head"><span class="task-num">Task 1</span><h3>Reverse an event title</h3></header>
+        <p class="task-desc">Create an event title input and display the title in reverse order.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t1-input">Event title</label>
+            <input type="text" id="t1-input" placeholder="e.g. Spring Music Festival" value="Spring Music Festival">
+          </div>
+          <div class="actions"><button class="btn" id="t1-btn">Reverse title</button></div>
+          <div class="result" id="t1-out" role="status" aria-live="polite">The reversed title will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-2">
+        <header class="task-head"><span class="task-num">Task 2</span><h3>First, middle and last characters</h3></header>
+        <p class="task-desc">Extract the first, middle, and last characters of an entered event name.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t2-input">Event name</label>
+            <input type="text" id="t2-input" placeholder="e.g. Hackathon" value="Hackathon">
+          </div>
+          <div class="actions"><button class="btn" id="t2-btn">Extract characters</button></div>
+          <div class="result" id="t2-out" role="status" aria-live="polite">The characters will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-3">
+        <header class="task-head"><span class="task-num">Task 3</span><h3>Longest word in a description</h3></header>
+        <p class="task-desc">Identify the longest word in an event description.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t3-input">Event description</label>
+            <textarea id="t3-input" rows="3">Join the annual technology summit featuring inspiring speakers, interactive workshops and networking opportunities.</textarea>
+          </div>
+          <div class="actions"><button class="btn" id="t3-btn">Find longest word</button></div>
+          <div class="result" id="t3-out" role="status" aria-live="polite">The longest word will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-4">
+        <header class="task-head"><span class="task-num">Task 4</span><h3>Uppercase and lowercase</h3></header>
+        <p class="task-desc">Convert an event announcement into uppercase and lowercase using two separate buttons.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t4-input">Event announcement</label>
+            <textarea id="t4-input" rows="2">Registration for the Career Networking Day is now Open!</textarea>
+          </div>
+          <div class="actions">
+            <button class="btn" id="t4-upper">UPPERCASE</button>
+            <button class="btn btn-secondary" id="t4-lower">lowercase</button>
+          </div>
+          <div class="result" id="t4-out" role="status" aria-live="polite">The converted announcement will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-5">
+        <header class="task-head"><span class="task-num">Task 5</span><h3>Keyword search</h3></header>
+        <p class="task-desc">Search for a particular keyword in an announcement and display its starting position.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t5-text">Announcement</label>
+            <textarea id="t5-text" rows="2">The Spring Music Festival takes place on the Campus Green. Tickets are available at the Student Union.</textarea>
+          </div>
+          <div class="field">
+            <label for="t5-keyword">Keyword <span class="hint">(search is not case-sensitive)</span></label>
+            <input type="text" id="t5-keyword" placeholder="e.g. campus" value="Campus">
+          </div>
+          <div class="actions"><button class="btn" id="t5-btn">Search keyword</button></div>
+          <div class="result" id="t5-out" role="status" aria-live="polite">The keyword position will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-6">
+        <header class="task-head"><span class="task-num">Task 6</span><h3>Description analysis</h3></header>
+        <p class="task-desc">Analyse an event description and display its word count, character count, and number of spaces.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t6-input">Event description</label>
+            <textarea id="t6-input" rows="3">The Inter-Faculty Sports Cup brings together teams from every faculty for a day of football, basketball and athletics.</textarea>
+          </div>
+          <div class="actions"><button class="btn" id="t6-btn">Analyse description</button></div>
+          <div class="result" id="t6-out" role="status" aria-live="polite">The analysis will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <!-- =====================================================
+           ARRAYS AND ARRAY METHODS (Tasks 7–14)
+           ===================================================== -->
+      <h2 class="task-group-title">Arrays and array methods</h2>
+
+      <article class="task" id="task-7">
+        <header class="task-head"><span class="task-num">Task 7</span><h3>University events list</h3></header>
+        <p class="task-desc">Create an array containing five university event names and display them as a list.</p>
+        <div class="task-body">
+          <div class="actions"><button class="btn" id="t7-btn">Display event list</button></div>
+          <div class="result" id="t7-out" role="status" aria-live="polite">The list of events will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-8">
+        <header class="task-head"><span class="task-num">Task 8</span><h3>Second-last event</h3></header>
+        <p class="task-desc">Display the event located at the second-last position in the array.</p>
+        <div class="task-body">
+          <div class="actions"><button class="btn" id="t8-btn">Show second-last event</button></div>
+          <div class="result" id="t8-out" role="status" aria-live="polite">The second-last event will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-9">
+        <header class="task-head"><span class="task-num">Task 9</span><h3>Events from popup input</h3></header>
+        <p class="task-desc">Allow the user to enter three event names through popup input and display the final event.</p>
+        <div class="task-body">
+          <div class="actions"><button class="btn" id="t9-btn" data-tooltip="Opens 3 popup windows">Enter 3 events</button></div>
+          <div class="result" id="t9-out" role="status" aria-live="polite">The entered events will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-10">
+        <header class="task-head"><span class="task-num">Task 10</span><h3>Find an event's position</h3></header>
+        <p class="task-desc">Find the position of a particular event entered by the user.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t10-input">Event name <span class="hint">(choose a suggestion or type one)</span></label>
+            <input type="text" id="t10-input" list="t10-suggestions" placeholder="e.g. Career Networking Day" value="Career Networking Day">
+            <datalist id="t10-suggestions"></datalist>
+          </div>
+          <div class="actions"><button class="btn" id="t10-btn">Find position</button></div>
+          <div class="result" id="t10-out" role="status" aria-live="polite">The position will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-11">
+        <header class="task-head"><span class="task-num">Task 11</span><h3>Add a €5 registration fee with map()</h3></header>
+        <p class="task-desc">Use map() to add a fixed registration fee of €5 to every event price.</p>
+        <div class="task-body">
+          <div class="actions"><button class="btn" id="t11-btn">Apply €5 fee</button></div>
+          <div class="result" id="t11-out" role="status" aria-live="polite">The updated prices will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-12">
+        <header class="task-head"><span class="task-num">Task 12</span><h3>Sort registration fees</h3></header>
+        <p class="task-desc">Sort event registration fees from lowest to highest.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t12-input">Registration fees in € <span class="hint">(separate with commas)</span></label>
+            <input type="text" id="t12-input" value="25, 8, 15, 40, 5, 12">
+          </div>
+          <div class="actions"><button class="btn" id="t12-btn">Sort lowest → highest</button></div>
+          <div class="result" id="t12-out" role="status" aria-live="polite">The sorted fees will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-13">
+        <header class="task-head"><span class="task-num">Task 13</span><h3>Remove a cancelled event with splice()</h3></header>
+        <p class="task-desc">Use splice() to remove an event that has been cancelled.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t13-select">Cancelled event</label>
+            <select id="t13-select"></select>
+          </div>
+          <div class="actions">
+            <button class="btn" id="t13-btn">Remove event</button>
+            <button class="btn btn-secondary" id="t13-reset">Restore list</button>
+          </div>
+          <div class="result" id="t13-out" role="status" aria-live="polite">The updated event list will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-14">
+        <header class="task-head"><span class="task-num">Task 14</span><h3>Insert a new event with splice()</h3></header>
+        <p class="task-desc">Use splice() to insert a new event into a specified position.</p>
+        <div class="task-body">
+          <div class="field-row">
+            <div class="field">
+              <label for="t14-name">New event name</label>
+              <input type="text" id="t14-name" placeholder="e.g. Photography Workshop" value="Photography Workshop">
+            </div>
+            <div class="field">
+              <label for="t14-position">Position <span class="hint">(1 = first)</span></label>
+              <input type="number" id="t14-position" min="1" step="1" value="2">
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn" id="t14-btn">Insert event</button>
+            <button class="btn btn-secondary" id="t14-reset">Restore list</button>
+          </div>
+          <div class="result" id="t14-out" role="status" aria-live="polite">The updated event list will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <!-- =====================================================
+           FUNCTIONS AND CALCULATIONS (Tasks 15–19)
+           ===================================================== -->
+      <h2 class="task-group-title">Functions and calculations</h2>
+
+      <article class="task" id="task-15">
+        <header class="task-head"><span class="task-num">Task 15</span><h3>Event fee calculator</h3></header>
+        <p class="task-desc">Create an event fee calculator supporting addition, subtraction, multiplication, and division.</p>
+        <div class="task-body">
+          <div class="field-row">
+            <div class="field">
+              <label for="t15-a">First value (€)</label>
+              <input type="number" id="t15-a" step="any" value="45">
+            </div>
+            <div class="field">
+              <label for="t15-b">Second value (€)</label>
+              <input type="number" id="t15-b" step="any" value="3">
+            </div>
+          </div>
+          <div class="actions op-buttons" id="t15-ops">
+            <button class="btn" data-op="+" data-tooltip="Addition" aria-label="Add">+</button>
+            <button class="btn" data-op="-" data-tooltip="Subtraction" aria-label="Subtract">−</button>
+            <button class="btn" data-op="*" data-tooltip="Multiplication" aria-label="Multiply">×</button>
+            <button class="btn" data-op="/" data-tooltip="Division" aria-label="Divide">÷</button>
+          </div>
+          <div class="result" id="t15-out" role="status" aria-live="polite">Choose an operation to see the result.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-16">
+        <header class="task-head"><span class="task-num">Task 16</span><h3>Total registration cost</h3></header>
+        <p class="task-desc">Create a function to calculate the total registration cost for a specified number of participants.</p>
+        <div class="task-body">
+          <div class="field-row">
+            <div class="field">
+              <label for="t16-fee">Fee per participant (€)</label>
+              <input type="number" id="t16-fee" min="0" step="0.01" value="15">
+            </div>
+            <div class="field">
+              <label for="t16-count">Number of participants</label>
+              <input type="number" id="t16-count" min="1" step="1" value="12">
+            </div>
+          </div>
+          <div class="actions"><button class="btn" id="t16-btn">Calculate total</button></div>
+          <div class="result" id="t16-out" role="status" aria-live="polite">The total cost will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-17">
+        <header class="task-head"><span class="task-num">Task 17</span><h3>15% discount</h3></header>
+        <p class="task-desc">Create a function to calculate a 15% discount on an event registration fee.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t17-fee">Registration fee (€)</label>
+            <input type="number" id="t17-fee" min="0" step="0.01" value="40">
+          </div>
+          <div class="actions"><button class="btn" id="t17-btn">Apply 15% discount</button></div>
+          <div class="result" id="t17-out" role="status" aria-live="polite">The discounted fee will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-18">
+        <header class="task-head"><span class="task-num">Task 18</span><h3>Registration capacity check</h3></header>
+        <p class="task-desc">Create a function to determine whether an event has reached its registration capacity.</p>
+        <div class="task-body">
+          <div class="field-row">
+            <div class="field">
+              <label for="t18-registered">Registered participants</label>
+              <input type="number" id="t18-registered" min="0" step="1" value="118">
+            </div>
+            <div class="field">
+              <label for="t18-capacity">Event capacity</label>
+              <input type="number" id="t18-capacity" min="1" step="1" value="120">
+            </div>
+          </div>
+          <div class="actions"><button class="btn" id="t18-btn">Check capacity</button></div>
+          <div class="result" id="t18-out" role="status" aria-live="polite">The capacity status will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-19">
+        <header class="task-head"><span class="task-num">Task 19</span><h3>Average registration fee</h3></header>
+        <p class="task-desc">Create a function to calculate the average registration fee from an array.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t19-input">Registration fees in € <span class="hint">(separate with commas)</span></label>
+            <input type="text" id="t19-input" value="15, 10, 0, 25, 8">
+          </div>
+          <div class="actions"><button class="btn" id="t19-btn">Calculate average</button></div>
+          <div class="result" id="t19-out" role="status" aria-live="polite">The average fee will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <!-- =====================================================
+           INPUT AND VALIDATION (Tasks 20–23)
+           ===================================================== -->
+      <h2 class="task-group-title">Input and validation</h2>
+
+      <article class="task" id="task-20">
+        <header class="task-head"><span class="task-num">Task 20</span><h3>Mobile number popup</h3></header>
+        <p class="task-desc">Create a popup that accepts a participant's mobile number and checks that it contains exactly 10 digits.</p>
+        <div class="task-body">
+          <div class="actions"><button class="btn" id="t20-btn" data-tooltip="Opens a popup window">Enter mobile number</button></div>
+          <div class="result" id="t20-out" role="status" aria-live="polite">The validation result will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-21">
+        <header class="task-head"><span class="task-num">Task 21</span><h3>Numbers or strings?</h3></header>
+        <p class="task-desc">Accept two values through popup inputs. If both are numbers, perform arithmetic operations; if both are strings, concatenate them.</p>
+        <div class="task-body">
+          <div class="actions"><button class="btn" id="t21-btn" data-tooltip="Opens 2 popup windows">Enter two values</button></div>
+          <div class="result" id="t21-out" role="status" aria-live="polite">The result will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-22">
+        <header class="task-head"><span class="task-num">Task 22</span><h3>Participant ID validator</h3></header>
+        <p class="task-desc">Create a participant ID validator that checks whether the entered ID contains only numbers.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t22-input">Participant ID</label>
+            <input type="text" id="t22-input" inputmode="numeric" placeholder="e.g. 20260451" value="20260451">
+          </div>
+          <div class="actions"><button class="btn" id="t22-btn">Validate ID</button></div>
+          <div class="result" id="t22-out" role="status" aria-live="polite">The validation result will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-23">
+        <header class="task-head"><span class="task-num">Task 23</span><h3>Registration email check</h3></header>
+        <p class="task-desc">Validate an event registration email address using a basic email format check.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t23-input">Email address</label>
+            <input type="email" id="t23-input" placeholder="name@example.com" value="student@rnu.lv">
+          </div>
+          <div class="actions"><button class="btn" id="t23-btn">Validate email</button></div>
+          <div class="result" id="t23-out" role="status" aria-live="polite">The validation result will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <!-- =====================================================
+           FORMS AND DATA HANDLING (Tasks 24–26)
+           ===================================================== -->
+      <h2 class="task-group-title">Forms and data handling</h2>
+
+      <article class="task" id="task-24">
+        <header class="task-head"><span class="task-num">Task 24</span><h3>Event registration form</h3></header>
+        <p class="task-desc">Create an event registration form containing name, email, mobile number, event category, and registration date. Include Submit and Reset buttons.</p>
+
+        <!-- novalidate: we show our own JavaScript error messages instead of the browser's -->
+        <form id="registration-form" class="task-body" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="reg-name">Full name</label>
+              <input type="text" id="reg-name" name="name" autocomplete="name" placeholder="e.g. Anna Berzina" required>
+              <span class="error-msg" id="reg-name-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-email">Email</label>
+              <input type="email" id="reg-email" name="email" autocomplete="email" placeholder="name@example.com" required>
+              <span class="error-msg" id="reg-email-error"></span>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="reg-mobile">Mobile number <span class="hint">(10 digits)</span></label>
+              <input type="tel" id="reg-mobile" name="mobile" autocomplete="tel" inputmode="numeric" placeholder="e.g. 2001234567" maxlength="10" required>
+              <span class="error-msg" id="reg-mobile-error"></span>
+            </div>
+            <div class="field">
+              <label for="reg-category">Event category</label>
+              <select id="reg-category" name="category" required>
+                <option value="">— Select a category —</option>
+                <option>Academic</option>
+                <option>Cultural</option>
+                <option>Sports</option>
+                <option>Career</option>
+                <option>Technology</option>
+                <option>Volunteering</option>
+              </select>
+              <span class="error-msg" id="reg-category-error"></span>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="reg-date">Registration date</label>
+              <input type="date" id="reg-date" name="date" required>
+              <span class="error-msg" id="reg-date-error"></span>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn">Submit registration</button>
+            <button type="reset" class="btn btn-secondary">Reset form</button>
+          </div>
+          <div class="result" id="t24-out" role="status" aria-live="polite">Fill in the form and press Submit.</div>
+        </form>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-25">
+        <header class="task-head"><span class="task-num">Task 25</span><h3>Registered participants table</h3></header>
+        <p class="task-desc">Display successfully submitted participant information in an HTML table.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Participants submitted through the Task 24 form</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Mobile</th>
+                <th scope="col">Category</th>
+                <th scope="col">Date</th>
+              </tr>
+            </thead>
+            <tbody id="participants-body">
+              <tr class="empty-row"><td colspan="6">No participants registered yet. Submit the form in Task 24.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-26">
+        <header class="task-head"><span class="task-num">Task 26</span><h3>Total registered participants</h3></header>
+        <p class="task-desc">Display the total number of registered participants and update the count when a new participant is added.</p>
+        <div class="counter">
+          <span class="counter-number" id="participant-count" aria-live="polite">0</span>
+          <div>
+            <strong>registered participants</strong>
+            <p class="hint" id="t26-out" style="margin: 0;">The count updates automatically after each successful registration.</p>
+          </div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <!-- =====================================================
+           OBJECTS, TIME AND EVENTS (Tasks 27–30)
+           ===================================================== -->
+      <h2 class="task-group-title">Objects, time and events</h2>
+
+      <article class="task" id="task-27">
+        <header class="task-head"><span class="task-num">Task 27</span><h3>Create an event object</h3></header>
+        <p class="task-desc">Create an event object containing event name, date, location, and available seats.</p>
+        <div class="task-body">
+          <div class="field-row">
+            <div class="field">
+              <label for="t27-name">Event name</label>
+              <input type="text" id="t27-name" value="Tech Innovation Summit">
+            </div>
+            <div class="field">
+              <label for="t27-date">Date</label>
+              <input type="date" id="t27-date" value="2027-03-15">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="t27-location">Location</label>
+              <input type="text" id="t27-location" value="Main Auditorium, Building A">
+            </div>
+            <div class="field">
+              <label for="t27-seats">Available seats</label>
+              <input type="number" id="t27-seats" min="0" step="1" value="120">
+            </div>
+          </div>
+          <div class="actions"><button class="btn" id="t27-btn">Create event object</button></div>
+          <div class="result" id="t27-out" role="status" aria-live="polite">The event object will appear here.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-28">
+        <header class="task-head"><span class="task-num">Task 28</span><h3>Event information card</h3></header>
+        <p class="task-desc">Display event object properties in a professionally styled event information card.</p>
+        <div class="task-body">
+          <p class="hint" style="margin: 0;">Uses the object created in Task 27 (or a default event object if Task 27 has not been run yet).</p>
+          <div class="actions"><button class="btn" id="t28-btn">Display event card</button></div>
+          <div id="t28-out" aria-live="polite"></div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-29">
+        <header class="task-head"><span class="task-num">Task 29</span><h3>Registration countdown timer</h3></header>
+        <p class="task-desc">Create a registration countdown timer with Start, Pause, and Reset functionality.</p>
+        <div class="task-body">
+          <div class="field">
+            <label for="t29-minutes">Registration closes in (minutes)</label>
+            <input type="number" id="t29-minutes" min="1" max="120" step="1" value="2">
+          </div>
+          <div class="timer-display" id="t29-display" role="timer" aria-live="off">02:00</div>
+          <div class="actions">
+            <button class="btn" id="t29-start">▶ Start</button>
+            <button class="btn btn-secondary" id="t29-pause" disabled>❚❚ Pause</button>
+            <button class="btn btn-secondary" id="t29-reset">↺ Reset</button>
+          </div>
+          <div class="result" id="t29-out" role="status" aria-live="polite">Press Start to begin the countdown.</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+
+      <article class="task" id="task-30">
+        <header class="task-head"><span class="task-num">Task 30</span><h3>Double-click event card</h3></header>
+        <p class="task-desc">Implement a double-click event on an event card that changes its background colour.</p>
+        <div class="task-body">
+          <div class="dbl-card" id="t30-card" tabindex="0" data-tooltip="Double-click to change colour">
+            <h4>Spring Music Festival</h4>
+            <p>📍 Campus Green · 🗓 2 April 2027</p>
+            <p><strong>Double-click this card</strong> to change its background colour.</p>
+          </div>
+          <div class="result" id="t30-out" role="status" aria-live="polite">Current background: White</div>
+        </div>
+        <footer class="task-footer"><a class="back-link" href="#task-nav">↑ Back to task navigation</a></footer>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Campus Event Manager</h2>
+          <p>A university event management website built with HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div>
+          <h2>Student</h2>
+          <p>Aykhan Dadashov</p>
+          <p>Assigned set: A</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="mini-project.html">Mini Project</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year">2026</span> Aykhan Dadashov · Web Technologies Practical Examination 2026/2027 · Riga Nordic University</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/tasks.js"></script>
+</body>
+</html>

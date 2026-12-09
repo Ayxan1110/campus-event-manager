@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student profile – Aykhan Dadashov, Web Technologies practical examination, Set A.">
+  <meta name="author" content="Aykhan Dadashov">
+  <title>Campus Event Manager | Profile</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Event Manager
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰ Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html" aria-current="page">Profile</a></li>
+          <li><a href="tasks.html">Tasks</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Student profile</span>
+        <h1>Aykhan Dadashov</h1>
+        <p>Web Technologies · Practical Examination 2026/2027 · Set A – Campus Event Manager</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container profile-grid">
+        <!-- Profile card -->
+        <aside class="card profile-card" aria-label="Profile summary">
+          <img src="images/avatar.svg" alt="Avatar with the initials of Aykhan Dadashov" width="160" height="160">
+          <h2>Aykhan Dadashov</h2>
+          <p class="role">Student · Riga Nordic University</p>
+          <a class="btn" href="tasks.html">View my 30 tasks</a>
+        </aside>
+
+        <div class="grid">
+          <!-- Student information table -->
+          <article class="card">
+            <h2>Student information</h2>
+            <div class="table-wrap">
+              <table class="info-table">
+                <tbody>
+                  <tr><th scope="row">Student name</th><td>Aykhan Dadashov</td></tr>
+                  <tr><th scope="row">Assigned set</th><td>A – Campus Event Manager</td></tr>
+                  <tr><th scope="row">Examination date</th><td><time datetime="2026-12-09">9 December 2026</time> (practice run)</td></tr>
+                  <tr><th scope="row">Course</th><td>Web Technologies</td></tr>
+                  <tr><th scope="row">University</th><td>Riga Nordic University</td></tr>
+                  <tr><th scope="row">Academic year</th><td>2026/2027</td></tr>
+                  <tr><th scope="row">Examination type</th><td>Individual practical development</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Technologies -->
+          <article class="card">
+            <h2>Technologies used</h2>
+            <ul class="skill-list">
+              <li>HTML5 semantic elements</li>
+              <li>CSS3 Grid &amp; Flexbox</li>
+              <li>Responsive design</li>
+              <li>JavaScript (ES6)</li>
+              <li>DOM manipulation</li>
+              <li>Form validation</li>
+              <li>Array methods</li>
+              <li>Timers &amp; events</li>
+            </ul>
+          </article>
+
+          <!-- Project summary -->
+          <article class="card">
+            <h2>About this project</h2>
+            <p>Campus Event Manager is a university event management website where students can explore events, register for activities, manage participant information and view event statistics.</p>
+            <p>The project contains a dashboard homepage, this profile page, a task navigation page with all 30 assigned JavaScript tasks, and an about page describing the application.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Campus Event Manager</h2>
+          <p>A university event management website built with HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div>
+          <h2>Student</h2>
+          <p>Aykhan Dadashov</p>
+          <p>Assigned set: A</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="mini-project.html">Mini Project</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year">2026</span> Aykhan Dadashov · Web Technologies Practical Examination 2026/2027 · Riga Nordic University</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

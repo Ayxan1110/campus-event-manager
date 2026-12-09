@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini project overview – Creator Hub by Aykhan Dadashov: project title, description and presentation screenshots.">
+  <meta name="author" content="Aykhan Dadashov">
+  <title>Campus Event Manager | Mini Project – Creator Hub</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Event Manager
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰ Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="tasks.html">Tasks</a></li>
+          <li><a href="mini-project.html" aria-current="page">Mini Project</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Project hero ===== -->
+    <section class="mp-hero" aria-labelledby="mp-title">
+      <div class="container mp-hero-inner">
+        <div>
+          <p class="mp-meta">
+            <span>Mini project</span>
+            <span>Aykhan Dadashov</span>
+            <time datetime="2026-12-09">9 December 2026</time>
+          </p>
+          <h1 id="mp-title">Creator&nbsp;Hub</h1>
+          <p class="mp-tagline">Find the creators behind every brand, in&nbsp;one&nbsp;search.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://claude.ai/artifact/3kwLyAPU1BqD7A3p6bwHtJ" target="_blank" rel="noopener">▶ Open the presentation</a>
+            <a class="btn btn-light" href="#screenshots">View screenshots</a>
+          </div>
+        </div>
+        <div class="mp-search" aria-hidden="true">
+          <div class="mp-searchbar">🔍 <span>food creators in Latvia with paid posts</span></div>
+          <div class="mp-tags">
+            <span>Topic: food</span><span>Lives in: Latvia</span><span>Paid posts: 1+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Summary ===== -->
+    <section class="section" aria-labelledby="summary-title">
+      <div class="container grid grid-2 mp-summary">
+        <div>
+          <span class="eyebrow">Project summary</span>
+          <h2 id="summary-title">What is Creator Hub?</h2>
+          <p class="mp-lead">Creator Hub is a page inside the Adsmom dashboard that lets a brand <strong>find Instagram creators</strong> and <strong>see which brands they already work with</strong>.</p>
+          <p>The whole idea fits in one search bar: you type what you want in plain words, an AI turns it into filters, and the filters appear as tags you can see and remove. It covers the creator market of Latvia, Lithuania and Estonia.</p>
+          <p><em>Note:</em> the source code belongs to the company, so this page shows the project through its presentation and screenshots.</p>
+        </div>
+        <div class="card mp-problem">
+          <h3>The problem it solves</h3>
+          <ul>
+            <li><strong>Hidden deals</strong> – a paid post looks like any other post.</li>
+            <li><strong>No market view</strong> – tools show creators one by one, not who works with which brand.</li>
+            <li><strong>Small markets skipped</strong> – big tools list only about 4,700 Baltic creators.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Key numbers ===== -->
+    <section class="mp-stats" aria-label="Key numbers">
+      <div class="container grid grid-4">
+        <div class="mp-stat"><span>66,534</span>Instagram creators</div>
+        <div class="mp-stat"><span>74,622</span>brands they work with</div>
+        <div class="mp-stat"><span>344,486</span>posts labelled by AI</div>
+        <div class="mp-stat"><span>3</span>Baltic countries</div>
+      </div>
+    </section>
+
+    <!-- ===== Three jobs + pipeline ===== -->
+    <section class="section" aria-labelledby="jobs-title">
+      <div class="container">
+        <span class="eyebrow">The idea</span>
+        <h2 id="jobs-title">One search bar, three jobs</h2>
+        <div class="grid grid-3">
+          <article class="card mp-job">
+            <span class="mp-letter">A</span>
+            <h3>Find creators</h3>
+            <p>Pick creators for a campaign by topic, country, followers and paid history.</p>
+            <p class="mp-quote">“food creators in Latvia”</p>
+          </article>
+          <article class="card mp-job">
+            <span class="mp-letter">B</span>
+            <h3>See a brand's creators</h3>
+            <p>Any Baltic brand, shown together with the creators it works with.</p>
+            <p class="mp-quote">“Who does this brand work with?”</p>
+          </article>
+          <article class="card mp-job">
+            <span class="mp-letter">C</span>
+            <h3>Check one creator</h3>
+            <p>The brands they worked with, paid or not, and how their posts perform.</p>
+            <p class="mp-quote">“Is this creator a good fit?”</p>
+          </article>
+        </div>
+
+        <h2 class="mp-subtitle">How it works</h2>
+        <ol class="mp-steps">
+          <li><b>Collect</b>A crawler reads public Instagram profiles and posts.</li>
+          <li><b>Label</b>AI tags topic, country, language and kind of deal.</li>
+          <li><b>Summarise</b>Nightly tables per creator and per brand.</li>
+          <li><b>Serve</b>A GraphQL API checks access and runs filters.</li>
+          <li><b>Show</b>One search-led page in the dashboard.</li>
+        </ol>
+
+        <div class="table-wrap mp-stack">
+          <table>
+            <caption>Technologies used in the three parts of the project</caption>
+            <thead>
+              <tr><th scope="col">Part</th><th scope="col">What it does</th><th scope="col">Technologies</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Data</td><td>Instagram crawler, AI labels, nightly summary tables</td><td>Postgres · Drizzle</td></tr>
+              <tr><td>API</td><td>Filters, name search, plain-word requests, access rules</td><td>NestJS · GraphQL</td></tr>
+              <tr><td>Page</td><td>Search bar, results, creator profile, brand page</td><td>Next.js · Apollo</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Screenshots gallery ===== -->
+    <section class="section mp-gallery-section" id="screenshots" aria-labelledby="shots-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Screenshots</span>
+            <h2 id="shots-title">The presentation, slide by slide</h2>
+          </div>
+          <p>Click any slide to view it full size. Use ← → to move between slides.</p>
+        </div>
+
+        <ul class="mp-gallery">
+          <li><button class="mp-thumb" data-index="0"><img src="images/mini-project/slide-01-cover.png" alt="Slide 1: Creator Hub cover with a sample search bar and filter tags" width="1920" height="1080" loading="lazy"><span>1 · Cover</span></button></li>
+          <li><button class="mp-thumb" data-index="1"><img src="images/mini-project/slide-02-problem.png" alt="Slide 2: the problem – hidden deals, no market view, small markets skipped" width="1920" height="1080" loading="lazy"><span>2 · The problem</span></button></li>
+          <li><button class="mp-thumb" data-index="2"><img src="images/mini-project/slide-03-jobs.png" alt="Slide 3: one search bar, three jobs" width="1920" height="1080" loading="lazy"><span>3 · The idea</span></button></li>
+          <li><button class="mp-thumb" data-index="3"><img src="images/mini-project/slide-04-numbers.png" alt="Slide 4: the data – creators, brands, labelled posts and countries" width="1920" height="1080" loading="lazy"><span>4 · The data</span></button></li>
+          <li><button class="mp-thumb" data-index="4"><img src="images/mini-project/slide-05-pipeline.png" alt="Slide 5: how it works in five steps – collect, label, summarise, serve, show" width="1920" height="1080" loading="lazy"><span>5 · How it works</span></button></li>
+          <li><button class="mp-thumb" data-index="5"><img src="images/mini-project/slide-06-search.png" alt="Slide 6: AI search turns plain words into removable filter tags" width="1920" height="1080" loading="lazy"><span>6 · Search</span></button></li>
+          <li><button class="mp-thumb" data-index="6"><img src="images/mini-project/slide-07-trust.png" alt="Slide 7: trust – paid versus unconfirmed posts" width="1920" height="1080" loading="lazy"><span>7 · Trust</span></button></li>
+          <li><button class="mp-thumb" data-index="7"><img src="images/mini-project/slide-08-stack.png" alt="Slide 8: three codebases – data, API and page" width="1920" height="1080" loading="lazy"><span>8 · Under the hood</span></button></li>
+          <li><button class="mp-thumb" data-index="8"><img src="images/mini-project/slide-09-results.png" alt="Slide 9: results – page load time and AI suggestion time" width="1920" height="1080" loading="lazy"><span>9 · Results</span></button></li>
+          <li><button class="mp-thumb" data-index="9"><img src="images/mini-project/slide-10-lessons.png" alt="Slide 10: three lessons learned and thank you" width="1920" height="1080" loading="lazy"><span>10 · What I learned</span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Lessons ===== -->
+    <section class="section" aria-labelledby="lessons-title">
+      <div class="container">
+        <span class="eyebrow">Reflection</span>
+        <h2 id="lessons-title">What I learned</h2>
+        <div class="grid grid-3">
+          <blockquote class="mp-lesson"><b>1</b>Test AI on real data – fake names in tests hid real bugs.</blockquote>
+          <blockquote class="mp-lesson"><b>2</b>Show what the AI understood – removable tags build trust.</blockquote>
+          <blockquote class="mp-lesson"><b>3</b>Ship in small steps – data, then API, then page.</blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox (HTML5 <dialog>) -->
+  <dialog class="lightbox" id="lightbox" aria-label="Slide viewer">
+    <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous slide">‹</button>
+    <figure>
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next slide">›</button>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Campus Event Manager</h2>
+          <p>A university event management website built with HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div>
+          <h2>Student</h2>
+          <p>Aykhan Dadashov</p>
+          <p>Assigned set: A</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="mini-project.html">Mini Project</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year">2026</span> Aykhan Dadashov · Web Technologies Practical Examination 2026/2027 · Riga Nordic University</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/mini-project.js"></script>
+</body>
+</html>

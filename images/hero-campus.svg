@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t"><title id="t">Illustration of a university building with event flags and confetti</title>
+<circle cx="240" cy="190" r="160" fill="#1f3a66"/>
+<circle cx="380" cy="70" r="34" fill="#f2b134"/>
+<rect x="70" y="300" width="340" height="14" rx="7" fill="#0f203d"/>
+<polygon points="240,90 400,160 80,160" fill="#e2583e"/>
+<rect x="90" y="160" width="300" height="20" fill="#f6f4ef"/>
+<rect x="90" y="286" width="300" height="16" fill="#f6f4ef"/>
+<g fill="#ffffff">
+<rect x="112" y="180" width="22" height="106"/><rect x="162" y="180" width="22" height="106"/>
+<rect x="296" y="180" width="22" height="106"/><rect x="346" y="180" width="22" height="106"/>
+</g>
+<rect x="212" y="214" width="56" height="72" rx="28" fill="#14284b"/>
+<rect x="212" y="250" width="56" height="36" fill="#14284b"/>
+<circle cx="240" cy="132" r="14" fill="#f6f4ef"/><circle cx="240" cy="132" r="9" fill="#14284b"/>
+<line x1="240" y1="132" x2="240" y2="126" stroke="#f2b134" stroke-width="2"/><line x1="240" y1="132" x2="245" y2="132" stroke="#f2b134" stroke-width="2"/>
+<path d="M60 70 Q150 110 240 70 T420 70" fill="none" stroke="#f6f4ef" stroke-width="2"/>
+<g><polygon points="90,79 110,85 96,104" fill="#f2b134"/><polygon points="140,92 160,95 148,116" fill="#23877b"/><polygon points="190,91 210,88 202,112" fill="#e2583e"/><polygon points="270,88 290,91 278,112" fill="#f2b134"/><polygon points="320,95 340,92 334,116" fill="#23877b"/><polygon points="370,86 390,80 384,104" fill="#e2583e"/></g>
+<g fill="#f2b134"><rect x="60" y="210" width="8" height="8" transform="rotate(20 64 214)"/><rect x="420" y="230" width="8" height="8" transform="rotate(40 424 234)"/><circle cx="430" cy="160" r="5" fill="#e2583e"/><circle cx="48" cy="150" r="5" fill="#23877b"/><rect x="400" y="120" width="6" height="12" fill="#23877b" transform="rotate(-25 403 126)"/></g>
+</svg>

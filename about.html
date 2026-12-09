@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Campus Event Manager – features, technologies and how to use the application.">
+  <meta name="author" content="Aykhan Dadashov">
+  <title>Campus Event Manager | About</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        Campus Event Manager
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰ Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="tasks.html">Tasks</a></li>
+          <li><a href="mini-project.html">Mini Project</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">About</span>
+        <h1>About Campus Event Manager</h1>
+        <p>A university event management website where students can explore events, register for activities, manage participant information and view event statistics.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-2">
+        <article class="card">
+          <h2>Features</h2>
+          <ul class="feature-list">
+            <li>Dashboard homepage with event statistics, featured event cards and a weekly schedule.</li>
+            <li>Student profile page with examination information.</li>
+            <li>Task navigation page with 30 clickable task links grouped by topic.</li>
+            <li>Event registration form with validation and meaningful error messages.</li>
+            <li>Participant table and live participant counter.</li>
+            <li>Event fee calculator, discount and capacity checks.</li>
+            <li>Registration countdown timer with Start, Pause and Reset.</li>
+            <li>Mini project page (Creator Hub) with a summary and a clickable slide gallery.</li>
+            <li>Responsive layout for desktop, tablet and mobile screens.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>How to use</h2>
+          <ol class="feature-list">
+            <li>Open <a href="tasks.html">Tasks</a> from the navigation bar.</li>
+            <li>Click any of the 30 task buttons — the page scrolls to that task.</li>
+            <li>Type a value in the input area (or use the pre-filled example).</li>
+            <li>Press the task's button to run the JavaScript function.</li>
+            <li>Read the result in the output area. Invalid input shows a red error message explaining what to fix.</li>
+            <li>Tasks 9, 20 and 21 open browser popups (<code>prompt()</code>) for input.</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2>Technologies</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th scope="col">Technology</th><th scope="col">Used for</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>HTML5</td><td>Page structure, semantic elements (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>footer</code>), forms and tables.</td></tr>
+                <tr><td>CSS3</td><td>Colours, typography, box model, Flexbox and Grid layouts, hover effects, animations, tooltips and media queries.</td></tr>
+                <tr><td>JavaScript</td><td>All 30 tasks: strings, arrays, functions, validation, forms, objects, timers and events.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Project structure</h2>
+<pre class="code-tree">campus-event-manager/
+├── index.html      Home / dashboard
+├── profile.html    Student profile
+├── tasks.html      30 tasks + navigation
+├── mini-project.html  Creator Hub overview
+├── about.html      This page
+├── css/
+│   └── style.css   All styles
+├── js/
+│   ├── main.js     Shared (menu, footer)
+│   ├── tasks.js    Logic for the 30 tasks
+│   └── mini-project.js  Slide viewer
+├── images/         Illustrations + slides
+├── screenshots/    Task screenshots
+└── README.md</pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <h2>Task categories</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Category</th><th scope="col">Tasks</th><th scope="col">Main concepts</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>String manipulation</td><td><a href="tasks.html#task-1">1 – 6</a></td><td><code>split</code>, <code>reverse</code>, <code>join</code>, <code>charAt</code>, <code>indexOf</code>, <code>toUpperCase</code></td></tr>
+              <tr><td>Arrays and array methods</td><td><a href="tasks.html#task-7">7 – 14</a></td><td><code>map</code>, <code>sort</code>, <code>splice</code>, <code>indexOf</code>, <code>length</code></td></tr>
+              <tr><td>Functions and calculations</td><td><a href="tasks.html#task-15">15 – 19</a></td><td>Function parameters, return values, <code>reduce</code></td></tr>
+              <tr><td>Input and validation</td><td><a href="tasks.html#task-20">20 – 23</a></td><td><code>prompt</code>, regular expressions, <code>isNaN</code></td></tr>
+              <tr><td>Forms and data handling</td><td><a href="tasks.html#task-24">24 – 26</a></td><td>Form events, validation, dynamic tables</td></tr>
+              <tr><td>Objects, time and events</td><td><a href="tasks.html#task-27">27 – 30</a></td><td>Objects, <code>setInterval</code>, <code>dblclick</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Campus Event Manager</h2>
+          <p>A university event management website built with HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div>
+          <h2>Student</h2>
+          <p>Aykhan Dadashov</p>
+          <p>Assigned set: A</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a href="mini-project.html">Mini Project</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="year">2026</span> Aykhan Dadashov · Web Technologies Practical Examination 2026/2027 · Riga Nordic University</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
